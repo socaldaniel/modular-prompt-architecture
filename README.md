@@ -22,6 +22,20 @@ Instead of crafting messy one-off prompts, MPA lets you compose them like LEGO b
 
 ## 📦 Folder Structure
 
+```
+modular-prompt-architecture/
+├── modules/
+│   ├── persona/
+│   ├── clarifier/
+│   ├── tone_rules/
+│   └── output/
+├── examples/
+│   └── bad_vs_upgraded.md
+├── tools/
+│   └── improve_prompt.md
+├── .gitignore
+└── README.md
+```
 
 ---
 
@@ -46,16 +60,21 @@ Modular prompts fix that. They can be:
 
 ### 1. Choose Your Modules
 
-- Select a `persona` (e.g., coach, researcher, critic)
-- Add a `clarifier` (e.g., explain, condense, translate)
-- Choose a `tone rule` (e.g., calm, poetic, terse)
+- Select a `persona` (e.g., coach, researcher, critic)  
+- Add a `clarifier` (e.g., explain, condense, translate)  
+- Choose a `tone rule` (e.g., calm, poetic, terse)  
 - Pick an `output format` (e.g., markdown, JSON)
 
 ### 2. Combine Into a Master Prompt
 
 Concatenate your selections into one instruction set:
 
-
+```
+[persona/default.txt]  
+[clarifier/refine.txt]  
+[tone_rules/calm.txt]  
+[output/markdown.txt]
+```
 
 ### 3. Paste Into GPT and Run It
 
